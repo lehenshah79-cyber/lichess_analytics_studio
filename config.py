@@ -1,5 +1,5 @@
 # config.py
-FILE_NAME = 'my_lichess_games[1].ndjson'
+FILE_NAME = 'my_lichess_games[1].zip'
 USERNAME = "lehen"
 
 ZOOM_FREE_CONFIG = {
