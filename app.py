@@ -4,17 +4,7 @@ import streamlit as st
 from config import FILE_NAME
 from data import load_and_preprocess_base_data
 
-from components import (
-    graph1,
-    graph2,
-    graph3,
-    graph4,
-    graph5,
-    graph6,
-    graph7,
-    graph8,
-    graph9,
-    graph10)
+import graph1, graph2,graph3,graph4,graph5,graph6,graph7,graph8,graph9,graph10
 st.set_page_config(
     page_title=" Lichess Analytics Studio",
     page_icon="",
